@@ -129,15 +129,6 @@ Combat follows a separate resolution path when an attack is resolved. The stats 
 - **Signal-based communication:** Signals provide a way to communicate events between systems.
 - **Inspectable behavior:** Debugging tools help developers observe runtime state.
 
-## Related Pages
-
-- [[Entity System](https://chatgpt.com/c/Entity-System)](Entity-System)
-- [[Ability System](https://chatgpt.com/c/Ability-System)](Ability-System)
-- [[Movement System](https://chatgpt.com/c/Movement-System)](Movement-System)
-- [[Combat System](https://chatgpt.com/c/Combat-System)](Combat-System)
-- [[Stats System](https://chatgpt.com/c/Stats-System)](Stats-System)
-- [[Debug UI](https://chatgpt.com/c/Debug-UI)](Debug-UI)
-
 ---
 
 *This page describes the architecture currently identified in the project. Planned features and unfinished integrations should be documented separately from implemented behavior.*
